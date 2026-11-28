@@ -1,11 +1,22 @@
 # Cherry Loop
 
-Static showcase site for cherry.loop.crochet (Arabic, RTL). No build step.
+Arabic (RTL) showcase site for cherry.loop.crochet. Static site + one serverless function. No build step.
 
-## Edit products
-Open `index.html`, find `<script id="state" type="application/json">`.
-Each product has `name`, `price` (number only, empty = "price on request"), `cat`, `badge`, `desc`, and `images`.
-Put new photos in `images/` and point `"url"` to `images/<file>.jpg`.
+- `index.html` — the site. Reads products from `data/site.json`.
+- `data/site.json` — shop settings and products (edited by the admin panel).
+- `images/` — product photos.
+- `admin/` — admin panel at `/admin` (password protected).
+- `api/admin.js` — serverless function: saves `data/site.json` + new photos to GitHub in one commit; Vercel redeploys by itself.
 
-## Deploy
-Vercel: Framework Preset = Other, no build command, no output directory.
+## Vercel setup
+Framework Preset = Other, no build command, no output directory.
+
+Environment Variables (Project -> Settings -> Environment Variables), then Redeploy:
+
+| Name | Value |
+|---|---|
+| `GITHUB_TOKEN` | fine-grained token for this repo only, permission **Contents: Read and write** |
+| `ADMIN_PASSWORD` | the password used to enter `/admin` |
+
+## Using the admin
+Open `https://<your-site>/admin`, sign in, edit, press "حفظ ونشر". The live site updates after about a minute.
