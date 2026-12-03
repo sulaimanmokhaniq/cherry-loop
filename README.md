@@ -20,3 +20,6 @@ Environment Variables (Project -> Settings -> Environment Variables), then Redep
 
 ## Using the admin
 Open `https://<your-site>/admin`, sign in, edit, press "حفظ ونشر". The live site updates after about a minute.
+
+## Changing the hero picture
+In `/admin` → الإعدادات → «صورة الصفحة الأولى»: either build a collage from 4 product photos («تركيب صورة من 4 قطع») or upload a finished picture (auto-cropped to 4:5). Only the image file changes; the frame, tilt, float, sheen and zoom animations are CSS in `index.html` and are unaffected.
