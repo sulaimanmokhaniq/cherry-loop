@@ -13,7 +13,7 @@
       "url": "images/u-mx4ypvcjjmuk.jpg"
     }
   },
-  "next": 26,
+  "next": 27,
   "products": [
     {
       "id": "pmx6dsgdh",
@@ -75,6 +75,26 @@
         {
           "id": "images/u-mx4z2cvr8yo1.jpg",
           "url": "images/u-mx4z2cvr8yo1.jpg"
+        }
+      ],
+      "art": null
+    },
+    {
+      "id": "pmxm6hblc",
+      "n": 26,
+      "name": "حقيبة يد ",
+      "price": "",
+      "cat": "حقائب",
+      "badge": "",
+      "desc": "حقيبة يد بكشكشة على الاطراف وفيونكة في المنتصف مناسبة للمناسبات والزيارات ",
+      "images": [
+        {
+          "id": "images/u-mxm6htfel102.jpg",
+          "url": "images/u-mxm6htfel102.jpg"
+        },
+        {
+          "id": "images/u-mxm6htky488c.jpg",
+          "url": "images/u-mxm6htky488c.jpg"
         }
       ],
       "art": null
